@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Kahve Daveti</title>
+
+<style>
+body{
+    text-align:center;
+    font-family:Arial;
+    margin-top:100px;
+}
+
+button{
+    font-size:20px;
+    padding:10px 20px;
+    margin:10px;
+}
+</style>
+
+</head>
+<body>
+
+<h1>🧛‍♂️ benimle yarın kahve içer misin?(temizlik bittiyse tabi ki...)</h1>
+
+<button onclick="evet()">Olabiler </button>
+<button id="hayir" onmouseover="kac()">Olmaz </button>
+
+<script>
+function evet(){
+    document.body.innerHTML =
+    "<h1>o zaman yarın görüşürüz ...</h1>";
+}
+
+function kac(){
+    let btn = document.getElementById("hayir");
+
+    btn.style.position="absolute";
+    btn.style.left=Math.random()*500+"px";
+    btn.style.top=Math.random()*400+"px";
+}
+</script>
+
+</body>
+</html>
